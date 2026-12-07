@@ -1,0 +1,44 @@
+
+--- Clipboard Entry at 17:19:16 ---
+.\.venv\Scripts\python.exe -m pip install watchdog pyperclip
+
+
+--- Clipboard Entry at 18:55:42 ---
+sz2[i][0]
+
+--- Clipboard Entry at 18:56:14 ---
+sz = [
+    ["#", ".", "#", ".", "#"],     
+    [".", ".", ".", ".", "."],     
+    ["#", ".", "#", ".", "#"],
+    [".", ".", ".", ".", "."],
+    ["#", ".", "#", ".", "#"],
+]
+
+
+
+sz2 = []
+vrsta = {}
+for index, value in enumerate(sz):
+    vrsta[index] = 0
+    for index_rov, value_row in enumerate(value):
+        if value_row == "#":
+            sz2.append([index,index_rov])
+            vrsta[index] +=1
+ponovitve = [x for x in vrsta.values()]
+print(ponovitve)
+print(sz2)
+kvadrati = 0
+for i in range(len(sz2)-1):
+        for j in ponovitve:
+            for a in range(j-1):
+                x = int(sz2[i+a][1])
+                y = int(sz2[i][1])
+                x = abs(x-y)
+                y = sz2[i][0]
+                z = sz2[i+a][1]
+                if [x, y] in sz2 and [x, z] in sz2:
+                    kvadrati += 1
+                    print([sz2[i][0],sz2[i][1]])
+print(kvadrati/2)
+
