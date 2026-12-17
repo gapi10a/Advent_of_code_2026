@@ -1,0 +1,8 @@
+ X is +1,+1 from RBRW
+ GN is between RBRW and GRM
+ GN is between GRM and CGCSW
+ A is at 10,0
+ B is between A and C
+ C is between B and D
+ D is at 40,0
+ CGCSW is 0,10 from B
